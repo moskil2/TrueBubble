@@ -64,6 +64,16 @@ Output APK: `app/build/outputs/apk/debug/app-debug.apk`
 
 ## Changelog
 
+### v0.2.7
+- Version numbering changed to X.Y.Z (previous release 0.26 = 0.2.6)
+- New sensor selection in Settings: Default (accelerometer + gyroscope + compass), No compass (accelerometer + gyroscope), Gravity, Accelerometer only - each with a short description; only sensors present on the device are listed, unavailable ones fall back to Default
+- "No compass" mode avoids reading shifts caused by nearby metal or magnets
+- Gravity and Accelerometer modes use the same angle convention as Default (legacy accelerometer fallback had an inverted pitch sign)
+- Settings screen redesigned: sections grouped in cards with accent headers
+- Menu redesigned: app card, Rate app + Check for updates, Version + Build, Website + GitHub links, expandable info tiles
+- "Android compatibility" tile removed from Menu
+- New texts translated into all 10 languages
+
 ### v0.21
 - Marker lines (zero-position marks) drawn on top of bubble in both linear and bullseye modes — matches real-world vial appearance
 - Manual calibration: fixed text field input (minus sign, comma, backspace now work correctly)
