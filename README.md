@@ -74,6 +74,15 @@ Output APK: `app/build/outputs/apk/debug/app-debug.apk`
 - "Android compatibility" tile removed from Menu
 - New texts translated into all 10 languages
 
+### v0.22 - v0.26
+- Application ID changed to `app.spotrobotics.truebubble` (Google Play release)
+- Menu: Terms of service, Contact form, Rate app, version and build date
+- Motion sensor paused while the app is in the background (saves battery)
+- Status bar and navigation bar icons follow the theme selected in Settings
+- Main screen scrolls on small screens; mini vials keep a fixed size
+- Smaller app size (fixed R8/ProGuard rules, library resources limited to the 10 app languages)
+- New texts translated into all 10 languages
+
 ### v0.21
 - Marker lines (zero-position marks) drawn on top of bubble in both linear and bullseye modes — matches real-world vial appearance
 - Manual calibration: fixed text field input (minus sign, comma, backspace now work correctly)
